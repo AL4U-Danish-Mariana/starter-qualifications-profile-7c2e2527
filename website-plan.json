@@ -1,0 +1,2142 @@
+{
+  "site_name": "Qualifications Profile",
+  "site_type": "personal portfolio",
+  "background_style": "gradient",
+  "brand_name_color": "",
+  "primary_audience": "recruiters, employers, collaborators, and professional contacts",
+  "primary_conversion_goal": "view projects and make contact",
+  "audience": "",
+  "business_goal": "MPinho _Resume_2026.doc",
+  "brand_voice": "",
+  "semantic_profile": {
+    "identity": "MPinho _Resume_2026.doc",
+    "profession": "",
+    "story": "MPinho _Resume_2026.doc",
+    "differentiator": "Professional Experience",
+    "about_copy": ""
+  },
+  "hero_strategy": {
+    "title": "Qualifications Profile",
+    "role": "",
+    "identity_tag": "Professional Experience",
+    "headline": "Building practical systems through Professional Experience for meaningful.",
+    "subtitle": "MPinho _Resume_2026.doc",
+    "value_proposition": "Professional Experience",
+    "primary_cta": "View Projects",
+    "secondary_cta": "Contact",
+    "hero_image_choice": "Use the supplied professional portrait in the hero; otherwise use the highest-priority brand image."
+  },
+  "design_direction": {
+    "color_palette": {
+      "color1": "#13294B",
+      "color2": "#C9873A"
+    },
+    "typography": "Modern, readable, polished sans-serif typography with strong hierarchy.",
+    "layout_style": "portfolio hero, bento about, featured projects, timeline, skills, credentials, gallery, contact panel",
+    "button_style": "premium pill/card CTAs with icons, hover states, active states, and visible focus states",
+    "card_style": "polished cards with meaningful content roles, not raw extracted fact cards",
+    "section_rhythm": "hero, narrative, work/services, proof/credentials, visual story, contact"
+  },
+  "narrative_strategy": {
+    "core_story": "MPinho _Resume_2026.doc",
+    "credibility_path": "Use the strongest source-grounded evidence before the contact invitation.",
+    "visitor_takeaway": "MPinho _Resume_2026.doc"
+  },
+  "content_map": {
+    "hero": [
+      "MPinho _Resume_2026.doc",
+      "Qualifications Profile"
+    ],
+    "about": [
+      "MPinho _Resume_2026.doc",
+      "Qualifications Profile",
+      "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding…",
+      "Professional Experience",
+      "2022"
+    ],
+    "projects": [
+      "Business development and sales leader with 15+ years of experience driving revenue…",
+      "U",
+      "Business Development Manager Developed and implemented strategic business and marketing…",
+      "Category Development Manager Directly collaborated with clients such as Heinz, Starkist…"
+    ],
+    "experience": [
+      "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding…",
+      "Professional Experience",
+      "Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful relationships with prospects, selling…",
+      "Category Development Manager Produced over $59 million in sales from drug channels and e-commerce by working with the team responsible for priority customers. Maximized overall category strength by increasing 25% in sales for the top two Sun Products Brands…",
+      "Category Development Manager Directly collaborated with clients such as Heinz, Starkist and Pinnacle Foods to further establish and develop best business practices while striving towards increases in company profit. Trained leadership development program…"
+    ],
+    "education": [
+      "2022",
+      "2020",
+      "Increased sales revenue by 51% for LatAm at Cint in 2018, surpassing sales goals to post the largest increases within the region since its expansion. Drove programs and engagement that reached 90% of sales goals in 2019, and in 2020 reached 102% growth.",
+      "2016",
+      "2013",
+      "2009"
+    ],
+    "skills": [
+      "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding…"
+    ],
+    "leadership": [
+      "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding…",
+      "Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful relationships with prospects, selling…",
+      "Category Development Manager Produced over $59 million in sales from drug channels and e-commerce by working with the team responsible for priority customers. Maximized overall category strength by increasing 25% in sales for the top two Sun Products Brands…",
+      "Category Development Manager Directly collaborated with clients such as Heinz, Starkist and Pinnacle Foods to further establish and develop best business practices while striving towards increases in company profit. Trained leadership development program…",
+      "Fluent in English, Portuguese, and Spanish; dual citizen of the United States and Brazil. Member of prominent global associations including Toastmasters International, WIRe, WAVIT, AVIXA councils, and Women in Tech."
+    ],
+    "achievements": [
+      "Received distinguished expatriate recognition honoring a small select group in a company that employs over 15,000 associates worldwide. Category Business Analyst",
+      "Education and Certification"
+    ],
+    "contact": []
+  },
+  "image_strategy": {
+    "uploaded_asset_count": 5,
+    "minimum_asset_usage_ratio": 0.8,
+    "assets": [
+      {
+        "field": "headshot",
+        "src": "assets/headshot.jpg",
+        "originalName": "headshot-1783787785076-f7a73ecc.jpg",
+        "mimetype": "image/jpeg",
+        "vision_analyzed": true,
+        "importance_score": 87,
+        "visual_quality": {
+          "width": 400,
+          "height": 400,
+          "megapixels": 0.16,
+          "resolution_score": 36,
+          "sharpness_score": 73,
+          "exposure_score": 75,
+          "overall_score": 57
+        },
+        "subject": "Headshot 1783787785076 F7A73Ecc",
+        "scene": "Headshot 1783787785076 F7A73Ecc",
+        "relationship_to_text": "MAIN SOURCE: MPinho _Resume_2026.doc",
+        "recommended_placement": "hero",
+        "recommended_crop": "portrait crop; preserve the full face, shoulders, and natural headroom",
+        "caption": "Headshot 1783787785076 F7A73Ecc",
+        "subtitle": "MAIN SOURCE: MPinho _Resume_2026.doc",
+        "priority": 87,
+        "semantic_type": "professional_portrait"
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-4.jfif",
+        "originalName": "gallery-1783787765449-45a28cf2.jfif",
+        "mimetype": "image/jpeg",
+        "vision_analyzed": true,
+        "importance_score": 61,
+        "visual_quality": {
+          "width": 1125,
+          "height": 663,
+          "megapixels": 0.75,
+          "resolution_score": 50,
+          "sharpness_score": 100,
+          "exposure_score": 82,
+          "overall_score": 74
+        },
+        "subject": "Gallery 1783787765449 45A28Cf2",
+        "scene": "Gallery 1783787765449 45A28Cf2",
+        "relationship_to_text": "MAIN SOURCE: MPinho _Resume_2026.doc",
+        "recommended_placement": "visual story near the closest semantic theme",
+        "recommended_crop": "preserve the main subject",
+        "caption": "Gallery 1783787765449 45A28Cf2",
+        "subtitle": "MAIN SOURCE: MPinho _Resume_2026.doc",
+        "priority": 61,
+        "semantic_type": "supporting_gallery_image"
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-3.jfif",
+        "originalName": "gallery-1783787765643-981f310b.jfif",
+        "mimetype": "image/jpeg",
+        "vision_analyzed": true,
+        "importance_score": 59,
+        "visual_quality": {
+          "width": 989,
+          "height": 767,
+          "megapixels": 0.76,
+          "resolution_score": 50,
+          "sharpness_score": 76,
+          "exposure_score": 74,
+          "overall_score": 64
+        },
+        "subject": "Gallery 1783787765643 981F310B",
+        "scene": "Gallery 1783787765643 981F310B",
+        "relationship_to_text": "MAIN SOURCE: MPinho _Resume_2026.doc",
+        "recommended_placement": "visual story near the closest semantic theme",
+        "recommended_crop": "preserve the main subject",
+        "caption": "Gallery 1783787765643 981F310B",
+        "subtitle": "MAIN SOURCE: MPinho _Resume_2026.doc",
+        "priority": 59,
+        "semantic_type": "supporting_gallery_image"
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-2.jfif",
+        "originalName": "gallery-1783787765139-986c7c49.jfif",
+        "mimetype": "image/jpeg",
+        "vision_analyzed": true,
+        "importance_score": 58,
+        "visual_quality": {
+          "width": 480,
+          "height": 400,
+          "megapixels": 0.19,
+          "resolution_score": 37,
+          "sharpness_score": 73,
+          "exposure_score": 100,
+          "overall_score": 62
+        },
+        "subject": "Gallery 1783787765139 986C7C49",
+        "scene": "Gallery 1783787765139 986C7C49",
+        "relationship_to_text": "MAIN SOURCE: MPinho _Resume_2026.doc",
+        "recommended_placement": "visual story near the closest semantic theme",
+        "recommended_crop": "preserve the main subject",
+        "caption": "Gallery 1783787765139 986C7C49",
+        "subtitle": "MAIN SOURCE: MPinho _Resume_2026.doc",
+        "priority": 58,
+        "semantic_type": "supporting_gallery_image"
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-1.jfif",
+        "originalName": "gallery-1783787765828-85aef0cd.jfif",
+        "mimetype": "image/jpeg",
+        "vision_analyzed": true,
+        "importance_score": 57,
+        "visual_quality": {
+          "width": 800,
+          "height": 800,
+          "megapixels": 0.64,
+          "resolution_score": 47,
+          "sharpness_score": 50,
+          "exposure_score": 82,
+          "overall_score": 55
+        },
+        "subject": "Gallery 1783787765828 85Aef0Cd",
+        "scene": "Gallery 1783787765828 85Aef0Cd",
+        "relationship_to_text": "MAIN SOURCE: MPinho _Resume_2026.doc",
+        "recommended_placement": "visual story near the closest semantic theme",
+        "recommended_crop": "preserve the main subject",
+        "caption": "Gallery 1783787765828 85Aef0Cd",
+        "subtitle": "MAIN SOURCE: MPinho _Resume_2026.doc",
+        "priority": 57,
+        "semantic_type": "supporting_gallery_image"
+      }
+    ],
+    "placement_rules": [
+      "Use professional portraits in the hero/about area when available.",
+      "A supplied professional portrait is mandatory in the hero and must never be demoted to a gallery-only image.",
+      "Use logos and brand marks as brand anchors, never as blurry generic placeholders.",
+      "Use certificates in an achievements/gallery context, not as generic marketing cards.",
+      "Use project, robotics, conference, screenshot, and media assets near the matching story section.",
+      "If an image is privacy-sensitive or irrelevant, omit it only when the quality validator can explain why."
+    ],
+    "customer_visual_direction": ""
+  },
+  "site_archetype": {
+    "id": "image_led_portfolio",
+    "directive": "Image-led creative/media portfolio: image-forward hero, gallery-led layout, visual project cards with minimal copy, and restrained typography that lets uploaded media lead.",
+    "skin": {
+      "base": "editorial-light",
+      "heroStyle": "media-fullbleed",
+      "cardStyle": "bento",
+      "accentTreatment": "flat"
+    }
+  },
+  "design_seed": "3118371f7074e401",
+  "theme_system": {
+    "primary_palette": {
+      "100": "color-mix(in srgb,#13294B 12%,#fff)",
+      "500": "#13294B",
+      "700": "#13294B"
+    },
+    "accent_palette": {
+      "100": "color-mix(in srgb,#C9873A 12%,#fff)",
+      "400": "#C9873A",
+      "600": "#C9873A"
+    },
+    "neutral_palette": {
+      "ink": "#111827",
+      "muted": "#5b6475",
+      "paper": "#fbfdff",
+      "soft": "#f0f4f8",
+      "line": "#dce4ee"
+    },
+    "card_radius": "20px",
+    "card_depth": "glass",
+    "shadow_style": "0 22px 64px rgba(15,23,42,.13)",
+    "animation_density": "none",
+    "typography_personality": {
+      "name": "quiet architectural",
+      "display": "Avenir Next, Century Gothic, Segoe UI, sans-serif",
+      "body": "Inter, Segoe UI, Arial, sans-serif"
+    },
+    "spacing_scale": {
+      "section": "clamp(72px,10vw,132px)",
+      "gap": "20px"
+    },
+    "background_system": "architectural-grid",
+    "nav_style": "top",
+    "texture": "none",
+    "image_treatment": "circle",
+    "interaction_intensity": "medium",
+    "motion_personality": "creative",
+    "accent_style": "minimal",
+    "card_style": "glass",
+    "section_separator": "none",
+    "visual_language": "Apple-inspired keynote narrative",
+    "preferences": {
+      "interaction_style": "medium",
+      "mouse_effects": "none",
+      "scroll_animations": "none",
+      "card_style": "ai_choice",
+      "section_density": "balanced",
+      "animation_style": "ai_choice",
+      "accent_style": "ai_choice"
+    }
+  },
+  "narrative_graph": {
+    "core_identity": {
+      "name": "Qualifications Profile",
+      "profession": "",
+      "identity": "MPinho _Resume_2026.doc"
+    },
+    "supporting_identities": [],
+    "major_themes": [
+      "Impact"
+    ],
+    "evidence": {
+      "projects": [
+        {
+          "title": "Business development and sales leader with 15+ years of experience driving revenue…",
+          "score": 7
+        },
+        {
+          "title": "U",
+          "score": 6
+        },
+        {
+          "title": "Business Development Manager Developed and implemented strategic business and marketing…",
+          "score": 2
+        },
+        {
+          "title": "Category Development Manager Directly collaborated with clients such as Heinz, Starkist…",
+          "score": 2
+        }
+      ],
+      "experience": [],
+      "achievements": [
+        "Received distinguished expatriate recognition honoring a small select group in a company that employs over 15,000 associates worldwide. Category Business Analyst",
+        "Education and Certification"
+      ],
+      "differentiators": [
+        "Professional Experience",
+        "Professional Training, Skills and Affiliations"
+      ]
+    },
+    "visual_assets": [
+      {
+        "src": "assets/headshot.jpg",
+        "subject": "Headshot 1783787785076 F7A73Ecc",
+        "priority": 87,
+        "placement": "hero"
+      },
+      {
+        "src": "assets/gallery-4.jfif",
+        "subject": "Gallery 1783787765449 45A28Cf2",
+        "priority": 61,
+        "placement": "visual story near the closest semantic theme"
+      },
+      {
+        "src": "assets/gallery-3.jfif",
+        "subject": "Gallery 1783787765643 981F310B",
+        "priority": 59,
+        "placement": "visual story near the closest semantic theme"
+      },
+      {
+        "src": "assets/gallery-2.jfif",
+        "subject": "Gallery 1783787765139 986C7C49",
+        "priority": 58,
+        "placement": "visual story near the closest semantic theme"
+      },
+      {
+        "src": "assets/gallery-1.jfif",
+        "subject": "Gallery 1783787765828 85Aef0Cd",
+        "priority": 57,
+        "placement": "visual story near the closest semantic theme"
+      }
+    ],
+    "calls_to_action": [],
+    "highlight_story": {
+      "category": "Impact",
+      "confidence": 0.92,
+      "items": [
+        {
+          "value": "15+",
+          "label": "Business development and sales leader with years of experience driving.",
+          "description": "Business development and sales leader with years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market.",
+          "source": "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding…",
+          "score": 12
+        },
+        {
+          "value": "51%",
+          "label": "Increased sales revenue by for LatAm at Cint in 2018.",
+          "description": "Increased sales revenue by for LatAm at Cint in 2018, surpassing sales goals to post the largest increases within the region since.",
+          "source": "Increased sales revenue by 51% for LatAm at Cint in 2018, surpassing sales goals to post the largest increases within the region since its expansion. Drove programs and engagement that reached 90% of sales goals in 2019, and in 2020 reached 102% growth.",
+          "score": 12
+        },
+        {
+          "value": "90%",
+          "label": "Increased sales revenue by 51% for LatAm at Cint in.",
+          "description": "Increased sales revenue by 51% for LatAm at Cint in 2018, surpassing sales goals to post the largest increases within the region.",
+          "source": "Increased sales revenue by 51% for LatAm at Cint in 2018, surpassing sales goals to post the largest increases within the region since its expansion. Drove programs and engagement that reached 90% of sales goals in 2019, and in 2020 reached 102% growth.",
+          "score": 12
+        },
+        {
+          "value": "102%",
+          "label": "Increased sales revenue by 51% for LatAm at Cint in.",
+          "description": "Increased sales revenue by 51% for LatAm at Cint in 2018, surpassing sales goals to post the largest increases within the region.",
+          "source": "Increased sales revenue by 51% for LatAm at Cint in 2018, surpassing sales goals to post the largest increases within the region since its expansion. Drove programs and engagement that reached 90% of sales goals in 2019, and in 2020 reached 102% growth.",
+          "score": 12
+        }
+      ],
+      "numeric": true
+    },
+    "about_copy": "MPinho _Resume_2026.doc",
+    "emphasis_terms": [],
+    "section_confidence": {
+      "about": 0.98,
+      "projects": 0.8999999999999999,
+      "services": 0,
+      "audience": 0,
+      "experience": 0.78,
+      "skills": 0,
+      "highlights": 0.92,
+      "achievements": 0.7100000000000001,
+      "gallery": 0.92,
+      "faq": 0.905,
+      "contact": 0.7,
+      "leadership": 0.86
+    },
+    "section_sequence": [
+      "hero",
+      "about",
+      "highlights",
+      "projects",
+      "experience",
+      "leadership",
+      "achievements",
+      "gallery",
+      "faq",
+      "contact"
+    ],
+    "section_labels": {
+      "about": "What I Build",
+      "projects": "Work with Consequence",
+      "services": "How We Help",
+      "audience": "Built For",
+      "experience": "Roles & Outcomes",
+      "skills": "Capability Map",
+      "highlights": "Impact",
+      "achievements": "Achievements",
+      "gallery": "Behind the Work",
+      "faq": "Common Questions",
+      "contact": "Let’s Connect",
+      "leadership": "Leadership"
+    },
+    "section_variants": {
+      "about": "rail",
+      "highlights": "mosaic",
+      "projects": "mosaic",
+      "experience": "rail",
+      "leadership": "editorial",
+      "achievements": "mosaic",
+      "gallery": "rail",
+      "faq": "bento"
+    },
+    "section_separators": {
+      "about": "gradient-haze",
+      "highlights": "angled-plane",
+      "projects": "angled-plane",
+      "experience": "none",
+      "leadership": "gradient-haze",
+      "achievements": "oversized-type",
+      "gallery": "fine-rule",
+      "faq": "fine-rule"
+    },
+    "section_layouts": {
+      "about": "bento",
+      "highlights": "statistics",
+      "projects": "case-study",
+      "experience": "case-study",
+      "leadership": "bento",
+      "achievements": "split",
+      "gallery": "visual-ledger",
+      "faq": "full-width"
+    },
+    "dynamic_sections": [
+      {
+        "id": "leadership",
+        "label": "Leadership",
+        "notes": [
+          "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding…",
+          "Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful relationships with prospects, selling…",
+          "Category Development Manager Directly collaborated with clients such as Heinz, Starkist and Pinnacle Foods to further establish and develop best business practices while striving towards increases in company profit. Trained leadership development program…"
+        ],
+        "asset_count": 0,
+        "confidence": 0.86,
+        "requested": false
+      }
+    ],
+    "background_zones": [
+      {
+        "section": "hero",
+        "treatment": "frosted-overlay",
+        "intensity": "hero"
+      },
+      {
+        "section": "projects",
+        "treatment": "aurora",
+        "intensity": "subtle"
+      },
+      {
+        "section": "gallery",
+        "treatment": "frosted-overlay",
+        "intensity": "subtle"
+      },
+      {
+        "section": "contact",
+        "treatment": "soft-radial",
+        "intensity": "subtle"
+      }
+    ],
+    "five_second_story": "Building practical systems through Professional Experience for meaningful."
+  },
+  "input_intelligence": {
+    "available": true,
+    "semantic_clusters": [
+      {
+        "id": "theme-3",
+        "label": "Software Engineering",
+        "importance_score": 100,
+        "sentences": [
+          "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods.",
+          "Delivered a 72% year-over-year increase in sales revenue by implementing strategic client engagement initiatives and fostering long-term relationships.",
+          "Strengthened high value client relationships to drive retention and repeat revenue; negotiated strategic contracts that improved profitability and reinforced long term loyalty.",
+          "Established productive and successful relationships with prospects, selling Lapine's platform/business model and continuously building potential clientele."
+        ]
+      },
+      {
+        "id": "theme-18",
+        "label": "Leadership",
+        "importance_score": 69,
+        "sentences": [
+          "Category Development Manager Produced over $59 million in sales from drug channels and e-commerce by working with the team responsible for priority customers.",
+          "Category Development Manager Directly collaborated with clients such as Heinz, Starkist and Pinnacle Foods to further establish and develop best business practices while striving towards increases in company profit."
+        ]
+      },
+      {
+        "id": "theme-15",
+        "label": "Impact",
+        "importance_score": 60,
+        "sentences": [
+          "Increased sales revenue by 51% for LatAm at Cint in 2018, surpassing sales goals to post the largest increases within the region since its expansion."
+        ]
+      },
+      {
+        "id": "theme-24",
+        "label": "Leadership",
+        "importance_score": 60,
+        "sentences": [
+          "Business Manager - Urban Selling Program Managed the activities and workflow of retail staff associates that acquire business with more than 400 grocery stores in the New York metropolitan area."
+        ]
+      },
+      {
+        "id": "theme-28",
+        "label": "Impact",
+        "importance_score": 60,
+        "sentences": [
+          "Received distinguished expatriate recognition honoring a small select group in a company that employs over 15,000 associates worldwide."
+        ]
+      },
+      {
+        "id": "theme-31",
+        "label": "Education",
+        "importance_score": 60,
+        "sentences": [
+          "Advanced Business Certificate in Marketing Intelligence University of Connecticut ▪ Stamford, CT 2006 Masters of Business Administration (MBA) Quinnipiac University ▪ Hamden, CT 2004Bachelors of Science Marketing Management and International Business Quinnipiac University ▪ Hamden, CT 2002"
+        ]
+      },
+      {
+        "id": "theme-14",
+        "label": "Software Engineering",
+        "importance_score": 57,
+        "sentences": [
+          "Regional Sales Director - U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients."
+        ]
+      },
+      {
+        "id": "theme-32",
+        "label": "Artificial Intelligence",
+        "importance_score": 57,
+        "sentences": [
+          "Proficient with Microsoft Office, Teams, Copilot, MS Studio, ChatGPT, Salesforce, HubSpot, NetSuite, and Nielsen/IRI consumer and retail data; continuously expanding expertise in artificial intelligence"
+        ]
+      },
+      {
+        "id": "theme-6",
+        "label": "Professional Experience Professional Training",
+        "importance_score": 56,
+        "sentences": [
+          "Professional Experience",
+          "Professional Training, Skills and Affiliations"
+        ]
+      },
+      {
+        "id": "theme-7",
+        "label": "Officepro Inc Stamford Remote",
+        "importance_score": 55,
+        "sentences": [
+          "OfficePro Inc, Stamford, CT (Remote) 2022 - Present Director of Business Development Identified and captured new market opportunities, expanding the company's footprint into high value verticals and emerging sectors."
+        ]
+      },
+      {
+        "id": "theme-16",
+        "label": "Drove Programs And Engagement",
+        "importance_score": 55,
+        "sentences": [
+          "Drove programs and engagement that reached 90% of sales goals in 2019, and in 2020 reached 102% growth."
+        ]
+      },
+      {
+        "id": "theme-19",
+        "label": "Maximized Overall Category Strength",
+        "importance_score": 55,
+        "sentences": [
+          "Maximized overall category strength by increasing 25% in sales for the top two Sun Products Brands in Q1 2016, led by amongst other things, more shelf space and the introduction of new items."
+        ]
+      },
+      {
+        "id": "theme-4",
+        "label": "Impact",
+        "importance_score": 52,
+        "sentences": [
+          "Known for surpassing sales goals, expanding enterprise accounts, and leading high impact initiatives across the U.S., Latin America, and Europe."
+        ]
+      },
+      {
+        "id": "theme-8",
+        "label": "Leadership",
+        "importance_score": 52,
+        "sentences": [
+          "Client Engagement Manager Led training and mentorship programs for AV Technicians, promoting best practices in client interaction and boosting team performance and cohesion."
+        ]
+      },
+      {
+        "id": "theme-23",
+        "label": "Leadership",
+        "importance_score": 52,
+        "sentences": [
+          "Also, received positive feedback from clients and letter of recommendation from President of Alva Amco for outstanding analytical performance."
+        ]
+      },
+      {
+        "id": "theme-25",
+        "label": "Cloud & Data",
+        "importance_score": 52,
+        "sentences": [
+          "Created and maintained a database of New York metropolitan area grocery stores that benefited clients such as Minute Maid, New World Pasta and Bush Beans by providing them with precise store location, inventory capacity and other statistical information that streamline cost."
+        ]
+      }
+    ],
+    "image_analysis_count": 5
+  },
+  "brand_dna": {
+    "personality": [
+      "professional",
+      "friendly",
+      "credible",
+      "polished",
+      "modern"
+    ],
+    "color_direction": "Use #13294B and #C9873A as the signature palette with premium neutral space.",
+    "typography": "Large confident display type, compact supporting labels, readable body copy.",
+    "spacing_philosophy": "Generous breathing room with dense, intentional cards only where useful.",
+    "animation_philosophy": "Tasteful scroll reveals, hover depth, and restrained motion that clarifies hierarchy.",
+    "photography_philosophy": "Images are storytelling devices placed near the concept they support.",
+    "shape_language": "Crisp cards, pill CTAs, layered panels, subtle glass depth.",
+    "interaction_philosophy": "Every action is a premium button; every hover state communicates affordance."
+  },
+  "visual_language": {
+    "name": "Apple-inspired keynote narrative",
+    "archetype": "image_led_portfolio",
+    "rationale": "Image-led creative/media portfolio: image-forward hero, gallery-led layout, visual project cards with minimal copy, and restrained typography that lets uploaded media lead."
+  },
+  "ux_storyboard": [
+    "identity-first hero with clear memory hook",
+    "personal narrative and engineering focus",
+    "featured work as evidence of capability",
+    "experience, stack, and achievements build credibility",
+    "media reinforces the story instead of decorating it",
+    "premium contact panel closes with clear next actions"
+  ],
+  "layout_blueprint": {
+    "layout_style": "asymmetric-brand-panel",
+    "section_rhythm": "premium-hero -> featured-project-bento -> project-spotlight-cards -> conversion-service-cards -> experience-timeline -> skill-constellation -> intentional-media-gallery -> premium-contact-cta-panel",
+    "variation_seed": "b29b39166e22"
+  },
+  "component_selection": [
+    "premium-hero",
+    "featured-project-bento",
+    "project-spotlight-cards",
+    "conversion-service-cards",
+    "experience-timeline",
+    "skill-constellation",
+    "intentional-media-gallery",
+    "premium-contact-cta-panel"
+  ],
+  "motion_plan": [
+    "intersection-observer reveals",
+    "button hover lift",
+    "card depth on hover",
+    "active navigation tracking",
+    "gallery hover focus"
+  ],
+  "design_critique": {
+    "target_score": 9.8,
+    "template_resemblance_max": 2,
+    "must_regenerate_below": 9.5
+  },
+  "source_facts": [
+    {
+      "fact": "MPinho _Resume_2026.doc",
+      "evidence_excerpt": "MPinho _Resume_2026.doc",
+      "category": "general",
+      "confidence": 1,
+      "importance": 0.75,
+      "public": true,
+      "source": "uploaded source material"
+    },
+    {
+      "fact": "Qualifications Profile",
+      "evidence_excerpt": "Qualifications Profile",
+      "category": "general",
+      "confidence": 1,
+      "importance": 0.64,
+      "public": true,
+      "source": "uploaded source material"
+    },
+    {
+      "fact": "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding…",
+      "evidence_excerpt": "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known…",
+      "category": "general",
+      "confidence": 1,
+      "importance": 0.74,
+      "public": true,
+      "source": "uploaded source material"
+    },
+    {
+      "fact": "Professional Experience",
+      "evidence_excerpt": "Professional Experience",
+      "category": "general",
+      "confidence": 1,
+      "importance": 0.63,
+      "public": true,
+      "source": "uploaded source material"
+    },
+    {
+      "fact": "2022",
+      "evidence_excerpt": "2022",
+      "category": "general",
+      "confidence": 1,
+      "importance": 0.72,
+      "public": true,
+      "source": "uploaded source material"
+    },
+    {
+      "fact": "Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful relationships with prospects, selling…",
+      "evidence_excerpt": "Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful…",
+      "category": "experience",
+      "confidence": 1,
+      "importance": 0.61,
+      "public": true,
+      "source": "uploaded source material"
+    },
+    {
+      "fact": "Cint, NYC, NY",
+      "evidence_excerpt": "Cint, NYC, NY",
+      "category": "general",
+      "confidence": 1,
+      "importance": 0.61,
+      "public": true,
+      "source": "uploaded source material"
+    },
+    {
+      "fact": "2020",
+      "evidence_excerpt": "2020",
+      "category": "general",
+      "confidence": 1,
+      "importance": 0.7,
+      "public": true,
+      "source": "uploaded source material"
+    },
+    {
+      "fact": "U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients.",
+      "evidence_excerpt": "U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients.",
+      "category": "general",
+      "confidence": 1,
+      "importance": 0.59,
+      "public": true,
+      "source": "uploaded source material"
+    },
+    {
+      "fact": "Increased sales revenue by 51% for LatAm at Cint in 2018, surpassing sales goals to post the largest increases within the region since its expansion. Drove programs and engagement that reached 90% of sales goals in 2019, and in 2020 reached 102% growth.",
+      "evidence_excerpt": "Increased sales revenue by 51% for LatAm at Cint in 2018, surpassing sales goals to post the largest increases within the region since its expansion. Drove programs and engagement that reached 90% of sales goals in…",
+      "category": "general",
+      "confidence": 1,
+      "importance": 0.69,
+      "public": true,
+      "source": "uploaded source material"
+    },
+    {
+      "fact": "2016",
+      "evidence_excerpt": "2016",
+      "category": "general",
+      "confidence": 1,
+      "importance": 0.68,
+      "public": true,
+      "source": "uploaded source material"
+    },
+    {
+      "fact": "Category Development Manager Produced over $59 million in sales from drug channels and e-commerce by working with the team responsible for priority customers. Maximized overall category strength by increasing 25% in sales for the top two Sun Products Brands…",
+      "evidence_excerpt": "Category Development Manager Produced over $59 million in sales from drug channels and e-commerce by working with the team responsible for priority customers. Maximized overall category strength by increasing 25% in…",
+      "category": "experience",
+      "confidence": 1,
+      "importance": 0.67,
+      "public": true,
+      "source": "uploaded source material"
+    },
+    {
+      "fact": "2013",
+      "evidence_excerpt": "2013",
+      "category": "general",
+      "confidence": 1,
+      "importance": 0.66,
+      "public": true,
+      "source": "uploaded source material"
+    },
+    {
+      "fact": "Category Development Manager Directly collaborated with clients such as Heinz, Starkist and Pinnacle Foods to further establish and develop best business practices while striving towards increases in company profit. Trained leadership development program…",
+      "evidence_excerpt": "Category Development Manager Directly collaborated with clients such as Heinz, Starkist and Pinnacle Foods to further establish and develop best business practices while striving towards increases in company profit.…",
+      "category": "business_name",
+      "confidence": 1,
+      "importance": 0.56,
+      "public": true,
+      "source": "uploaded source material"
+    },
+    {
+      "fact": "2009",
+      "evidence_excerpt": "2009",
+      "category": "general",
+      "confidence": 1,
+      "importance": 0.64,
+      "public": true,
+      "source": "uploaded source material"
+    },
+    {
+      "fact": "Innovation Conducted training seminars to European account teams that focused on the relationship and effects between innovation and the retailer.",
+      "evidence_excerpt": "Innovation Conducted training seminars to European account teams that focused on the relationship and effects between innovation and the retailer.",
+      "category": "general",
+      "confidence": 1,
+      "importance": 0.54,
+      "public": true,
+      "source": "uploaded source material"
+    },
+    {
+      "fact": "Received distinguished expatriate recognition honoring a small select group in a company that employs over 15,000 associates worldwide. Category Business Analyst",
+      "evidence_excerpt": "Received distinguished expatriate recognition honoring a small select group in a company that employs over 15,000 associates worldwide. Category Business Analyst",
+      "category": "business_name",
+      "confidence": 1,
+      "importance": 0.63,
+      "public": true,
+      "source": "uploaded source material"
+    },
+    {
+      "fact": "Education and Certification",
+      "evidence_excerpt": "Education and Certification",
+      "category": "achievement",
+      "confidence": 1,
+      "importance": 0.53,
+      "public": true,
+      "source": "uploaded source material"
+    },
+    {
+      "fact": "Professional Training, Skills and Affiliations",
+      "evidence_excerpt": "Professional Training, Skills and Affiliations",
+      "category": "general",
+      "confidence": 1,
+      "importance": 0.52,
+      "public": true,
+      "source": "uploaded source material"
+    },
+    {
+      "fact": "Fluent in English, Portuguese, and Spanish; dual citizen of the United States and Brazil. Member of prominent global associations including Toastmasters International, WIRe, WAVIT, AVIXA councils, and Women in Tech.",
+      "evidence_excerpt": "Fluent in English, Portuguese, and Spanish; dual citizen of the United States and Brazil. Member of prominent global associations including Toastmasters International, WIRe, WAVIT, AVIXA councils, and Women in Tech.",
+      "category": "general",
+      "confidence": 1,
+      "importance": 0.51,
+      "public": true,
+      "source": "uploaded source material"
+    }
+  ],
+  "must_include_facts": [
+    "MPinho _Resume_2026.doc",
+    "Qualifications Profile",
+    "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding…",
+    "Professional Experience",
+    "2022",
+    "Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful relationships with prospects, selling…",
+    "Cint, NYC, NY",
+    "2020",
+    "U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients.",
+    "Increased sales revenue by 51% for LatAm at Cint in 2018, surpassing sales goals to post the largest increases within the region since its expansion. Drove programs and engagement that reached 90% of sales goals in 2019, and in 2020 reached 102% growth.",
+    "2016",
+    "Category Development Manager Produced over $59 million in sales from drug channels and e-commerce by working with the team responsible for priority customers. Maximized overall category strength by increasing 25% in sales for the top two Sun Products Brands…",
+    "2013",
+    "Category Development Manager Directly collaborated with clients such as Heinz, Starkist and Pinnacle Foods to further establish and develop best business practices while striving towards increases in company profit. Trained leadership development program…",
+    "2009",
+    "Innovation Conducted training seminars to European account teams that focused on the relationship and effects between innovation and the retailer.",
+    "Received distinguished expatriate recognition honoring a small select group in a company that employs over 15,000 associates worldwide. Category Business Analyst",
+    "Education and Certification",
+    "Professional Training, Skills and Affiliations",
+    "Fluent in English, Portuguese, and Spanish; dual citizen of the United States and Brazil. Member of prominent global associations including Toastmasters International, WIRe, WAVIT, AVIXA councils, and Women in Tech."
+  ],
+  "project_cards": [
+    {
+      "title": "Business development and sales leader with 15+ years of experience driving revenue…",
+      "description": "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding…",
+      "details": [
+        "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known…"
+      ],
+      "evidence_excerpt": "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known…",
+      "problem": "",
+      "solution": "",
+      "technologies": [],
+      "results": "",
+      "github": "",
+      "live_demo": "",
+      "ranking": {
+        "score": 7,
+        "original_index": 0,
+        "dimensions": {
+          "technical_complexity": 0,
+          "visual_assets": 0,
+          "leadership": 0,
+          "innovation": 2,
+          "awards": 0,
+          "industry_relevance": 2,
+          "impact": 3,
+          "source_prominence": 0
+        }
+      }
+    },
+    {
+      "title": "U",
+      "description": "U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients.",
+      "details": [
+        "U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients."
+      ],
+      "evidence_excerpt": "U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients.",
+      "problem": "",
+      "solution": "",
+      "technologies": [],
+      "results": "",
+      "github": "",
+      "live_demo": "",
+      "ranking": {
+        "score": 6,
+        "original_index": 2,
+        "dimensions": {
+          "technical_complexity": 0,
+          "visual_assets": 0,
+          "leadership": 0,
+          "innovation": 2,
+          "awards": 0,
+          "industry_relevance": 2,
+          "impact": 0,
+          "source_prominence": 2
+        }
+      }
+    },
+    {
+      "title": "Business Development Manager Developed and implemented strategic business and marketing…",
+      "description": "Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful relationships with prospects, selling…",
+      "details": [
+        "Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful…"
+      ],
+      "evidence_excerpt": "Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful…",
+      "problem": "",
+      "solution": "",
+      "technologies": [],
+      "results": "",
+      "github": "",
+      "live_demo": "",
+      "ranking": {
+        "score": 2,
+        "original_index": 1,
+        "dimensions": {
+          "technical_complexity": 0,
+          "visual_assets": 0,
+          "leadership": 0,
+          "innovation": 0,
+          "awards": 0,
+          "industry_relevance": 2,
+          "impact": 0,
+          "source_prominence": 0
+        }
+      }
+    },
+    {
+      "title": "Category Development Manager Directly collaborated with clients such as Heinz, Starkist…",
+      "description": "Category Development Manager Directly collaborated with clients such as Heinz, Starkist and Pinnacle Foods to further establish and develop best business practices while striving towards increases in company profit. Trained leadership development program…",
+      "details": [
+        "Category Development Manager Directly collaborated with clients such as Heinz, Starkist and Pinnacle Foods to further establish and develop best business practices while striving towards increases in company profit.…"
+      ],
+      "evidence_excerpt": "Category Development Manager Directly collaborated with clients such as Heinz, Starkist and Pinnacle Foods to further establish and develop best business practices while striving towards increases in company profit.…",
+      "problem": "",
+      "solution": "",
+      "technologies": [],
+      "results": "",
+      "github": "",
+      "live_demo": "",
+      "ranking": {
+        "score": 2,
+        "original_index": 3,
+        "dimensions": {
+          "technical_complexity": 0,
+          "visual_assets": 0,
+          "leadership": 0,
+          "innovation": 0,
+          "awards": 0,
+          "industry_relevance": 2,
+          "impact": 0,
+          "source_prominence": 0
+        }
+      }
+    }
+  ],
+  "experience_groups": [],
+  "skill_categories": [],
+  "service_cards": [
+    {
+      "title": "Business development and sales leader with 15+ years of experience driving revenue…",
+      "description": "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding…",
+      "details": [
+        "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known…"
+      ],
+      "evidence_excerpt": "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known…"
+    },
+    {
+      "title": "Business Development Manager Developed and implemented strategic business and marketing…",
+      "description": "Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful relationships with prospects, selling…",
+      "details": [
+        "Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful…"
+      ],
+      "evidence_excerpt": "Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful…"
+    },
+    {
+      "title": "U",
+      "description": "U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients.",
+      "details": [
+        "U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients."
+      ],
+      "evidence_excerpt": "U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients."
+    },
+    {
+      "title": "Category Development Manager Produced over $59 million in sales from drug channels and e",
+      "description": "Category Development Manager Produced over $59 million in sales from drug channels and e-commerce by working with the team responsible for priority customers. Maximized overall category strength by increasing 25% in sales for the top two Sun Products Brands…",
+      "details": [
+        "Category Development Manager Produced over $59 million in sales from drug channels and e-commerce by working with the team responsible for priority customers. Maximized overall category strength by increasing 25% in…"
+      ],
+      "evidence_excerpt": "Category Development Manager Produced over $59 million in sales from drug channels and e-commerce by working with the team responsible for priority customers. Maximized overall category strength by increasing 25% in…"
+    },
+    {
+      "title": "Category Development Manager Directly collaborated with clients such as Heinz, Starkist…",
+      "description": "Category Development Manager Directly collaborated with clients such as Heinz, Starkist and Pinnacle Foods to further establish and develop best business practices while striving towards increases in company profit. Trained leadership development program…",
+      "details": [
+        "Category Development Manager Directly collaborated with clients such as Heinz, Starkist and Pinnacle Foods to further establish and develop best business practices while striving towards increases in company profit.…"
+      ],
+      "evidence_excerpt": "Category Development Manager Directly collaborated with clients such as Heinz, Starkist and Pinnacle Foods to further establish and develop best business practices while striving towards increases in company profit.…"
+    },
+    {
+      "title": "Received distinguished expatriate recognition honoring a small select group in a company…",
+      "description": "Received distinguished expatriate recognition honoring a small select group in a company that employs over 15,000 associates worldwide. Category Business Analyst",
+      "details": [
+        "Received distinguished expatriate recognition honoring a small select group in a company that employs over 15,000 associates worldwide. Category Business Analyst"
+      ],
+      "evidence_excerpt": "Received distinguished expatriate recognition honoring a small select group in a company that employs over 15,000 associates worldwide. Category Business Analyst"
+    }
+  ],
+  "audience_segments": [
+    {
+      "title": "Business development and sales leader with 15+ years of experience driving revenue…",
+      "description": "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding…",
+      "details": [
+        "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known…"
+      ],
+      "evidence_excerpt": "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known…"
+    },
+    {
+      "title": "Business Development Manager Developed and implemented strategic business and marketing…",
+      "description": "Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful relationships with prospects, selling…",
+      "details": [
+        "Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful…"
+      ],
+      "evidence_excerpt": "Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful…"
+    },
+    {
+      "title": "Increased sales revenue by 51% for LatAm at Cint in 2018, surpassing sales goals to post…",
+      "description": "Increased sales revenue by 51% for LatAm at Cint in 2018, surpassing sales goals to post the largest increases within the region since its expansion. Drove programs and engagement that reached 90% of sales goals in 2019, and in 2020 reached 102% growth.",
+      "details": [
+        "Increased sales revenue by 51% for LatAm at Cint in 2018, surpassing sales goals to post the largest increases within the region since its expansion. Drove programs and engagement that reached 90% of sales goals in…"
+      ],
+      "evidence_excerpt": "Increased sales revenue by 51% for LatAm at Cint in 2018, surpassing sales goals to post the largest increases within the region since its expansion. Drove programs and engagement that reached 90% of sales goals in…"
+    },
+    {
+      "title": "Category Development Manager Produced over $59 million in sales from drug channels and e",
+      "description": "Category Development Manager Produced over $59 million in sales from drug channels and e-commerce by working with the team responsible for priority customers. Maximized overall category strength by increasing 25% in sales for the top two Sun Products Brands…",
+      "details": [
+        "Category Development Manager Produced over $59 million in sales from drug channels and e-commerce by working with the team responsible for priority customers. Maximized overall category strength by increasing 25% in…"
+      ],
+      "evidence_excerpt": "Category Development Manager Produced over $59 million in sales from drug channels and e-commerce by working with the team responsible for priority customers. Maximized overall category strength by increasing 25% in…"
+    },
+    {
+      "title": "Category Development Manager Directly collaborated with clients such as Heinz, Starkist…",
+      "description": "Category Development Manager Directly collaborated with clients such as Heinz, Starkist and Pinnacle Foods to further establish and develop best business practices while striving towards increases in company profit. Trained leadership development program…",
+      "details": [
+        "Category Development Manager Directly collaborated with clients such as Heinz, Starkist and Pinnacle Foods to further establish and develop best business practices while striving towards increases in company profit.…"
+      ],
+      "evidence_excerpt": "Category Development Manager Directly collaborated with clients such as Heinz, Starkist and Pinnacle Foods to further establish and develop best business practices while striving towards increases in company profit.…"
+    },
+    {
+      "title": "Received distinguished expatriate recognition honoring a small select group in a company…",
+      "description": "Received distinguished expatriate recognition honoring a small select group in a company that employs over 15,000 associates worldwide. Category Business Analyst",
+      "details": [
+        "Received distinguished expatriate recognition honoring a small select group in a company that employs over 15,000 associates worldwide. Category Business Analyst"
+      ],
+      "evidence_excerpt": "Received distinguished expatriate recognition honoring a small select group in a company that employs over 15,000 associates worldwide. Category Business Analyst"
+    }
+  ],
+  "differentiators": [
+    {
+      "title": "Professional Experience",
+      "description": "Professional Experience",
+      "details": [
+        "Professional Experience"
+      ],
+      "evidence_excerpt": "Professional Experience"
+    },
+    {
+      "title": "Professional Training, Skills and Affiliations",
+      "description": "Professional Training, Skills and Affiliations",
+      "details": [
+        "Professional Training, Skills and Affiliations"
+      ],
+      "evidence_excerpt": "Professional Training, Skills and Affiliations"
+    }
+  ],
+  "faq_items": [
+    {
+      "question": "What is the main professional focus?",
+      "answer": "MPinho _Resume_2026.doc Qualifications Profile Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding… Professional Experience 2022 Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful relationships with prospects, selling… Cint, NYC, NY 2020 U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients. Increased sales revenue by 51% for LatAm at Cint in 2018, surpassing sales goals to post the largest increases within the region since its expansion. Drove programs and engagement that reached 90% of sales goals in 2019, and in 2020 reached 102% growth."
+    },
+    {
+      "question": "What kinds of projects are featured?",
+      "answer": "Business development and sales leader with 15+ years of experience driving revenue…: Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding… Business Development Manager Developed and implemented strategic business and marketing…: Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful relationships with prospects, selling… U: U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients. Category Development Manager Directly collaborated with clients such as Heinz, Starkist…: Category Development Manager Directly collaborated with clients such as Heinz, Starkist and Pinnacle Foods to further establish and develop best business practices while striving towards increases in company profit. Trained leadership development program…"
+    },
+    {
+      "question": "What evidence of impact is available?",
+      "answer": "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding… 2022 2020 MPinho _Resume_2026.doc Qualifications Profile Professional Experience Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful relationships with prospects, selling… Cint, NYC, NY U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients. Increased sales revenue by 51% for LatAm at Cint in 2018, surpassing sales goals to post the largest increases within the region since its expansion. Drove programs and engagement that reached 90% of sales goals in 2019, and in 2020 reached 102% growth."
+    },
+    {
+      "question": "What leadership experience is represented?",
+      "answer": "Category Development Manager Produced over $59 million in sales from drug channels and e-commerce by working with the team responsible for priority customers. Maximized overall category strength by increasing 25% in sales for the top two Sun Products Brands… MPinho _Resume_2026.doc Qualifications Profile Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding… Professional Experience 2022 Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful relationships with prospects, selling…"
+    },
+    {
+      "question": "What education or training supports the work?",
+      "answer": "Innovation Conducted training seminars to European account teams that focused on the relationship and effects between innovation and the retailer. Education and Certification Professional Training, Skills and Affiliations MPinho _Resume_2026.doc Qualifications Profile Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding… Professional Experience 2022 Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful relationships with prospects, selling… Cint, NYC, NY 2020 U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients."
+    },
+    {
+      "question": "What research or innovation themes appear?",
+      "answer": "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding… U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients. Innovation Conducted training seminars to European account teams that focused on the relationship and effects between innovation and the retailer. MPinho _Resume_2026.doc Qualifications Profile Professional Experience 2022 Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful relationships with prospects, selling…"
+    },
+    {
+      "question": "What achievements or credentials are documented?",
+      "answer": "Received distinguished expatriate recognition honoring a small select group in a company that employs over 15,000 associates worldwide. Category Business Analyst Education and Certification MPinho _Resume_2026.doc Qualifications Profile Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding… Professional Experience 2022 Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful relationships with prospects, selling… Cint, NYC, NY 2020 U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients."
+    },
+    {
+      "question": "What makes the work distinctive?",
+      "answer": "Professional Experience Professional Training, Skills and Affiliations MPinho _Resume_2026.doc Qualifications Profile Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding… 2022 Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful relationships with prospects, selling… Cint, NYC, NY 2020 U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients. Increased sales revenue by 51% for LatAm at Cint in 2018, surpassing sales goals to post the largest increases within the region since its expansion. Drove programs and engagement that reached 90% of sales goals in 2019, and in 2020 reached 102% growth."
+    },
+    {
+      "question": "How are projects carried from idea to outcome?",
+      "answer": "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known… Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful… U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients. MPinho _Resume_2026.doc Qualifications Profile Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding…"
+    }
+  ],
+  "do_not_include": [
+    "Do not invent names, employers, headlines, taglines, summaries, skills, locations, services, education, experience, metrics, or contact details."
+  ],
+  "generation_instructions": {
+    "selected_purpose": {
+      "key": "adaptive",
+      "label": "Adaptive website / let the generator decide",
+      "guidance": "Infer the best website type from the supplied material. It may be a portfolio, company site, consultant site, creator page, project showcase, nonprofit page, event page, academic profile, product/service landing page, or another one-page website structure. Build the strongest structure for the actual user goal rather than forcing a resume layout."
+    },
+    "visual_style": {
+      "key": "adaptive",
+      "guidance": "Choose the strongest layout and design system for the supplied material and customer prompt. Avoid generic resume-template sections."
+    },
+    "customer_design_direction": "",
+    "selected_colors": {
+      "color1": "#13294B",
+      "color2": "#C9873A"
+    },
+    "creative_preferences": {
+      "interaction_style": "medium",
+      "mouse_effects": "none",
+      "scroll_animations": "none",
+      "card_style": "ai_choice",
+      "section_density": "balanced",
+      "animation_style": "ai_choice",
+      "accent_style": "ai_choice"
+    },
+    "input_intelligence": {
+      "available": true,
+      "pipeline": [
+        "sentence_embeddings",
+        "semantic_clustering",
+        "topic_extraction",
+        "entity_linking",
+        "importance_ranking",
+        "vision_understanding"
+      ],
+      "semantic_clusters": [
+        {
+          "id": "theme-3",
+          "label": "Software Engineering",
+          "importance_score": 100,
+          "sentences": [
+            "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods.",
+            "Delivered a 72% year-over-year increase in sales revenue by implementing strategic client engagement initiatives and fostering long-term relationships.",
+            "Strengthened high value client relationships to drive retention and repeat revenue; negotiated strategic contracts that improved profitability and reinforced long term loyalty.",
+            "Established productive and successful relationships with prospects, selling Lapine's platform/business model and continuously building potential clientele."
+          ]
+        },
+        {
+          "id": "theme-18",
+          "label": "Leadership",
+          "importance_score": 69,
+          "sentences": [
+            "Category Development Manager Produced over $59 million in sales from drug channels and e-commerce by working with the team responsible for priority customers.",
+            "Category Development Manager Directly collaborated with clients such as Heinz, Starkist and Pinnacle Foods to further establish and develop best business practices while striving towards increases in company profit."
+          ]
+        },
+        {
+          "id": "theme-15",
+          "label": "Impact",
+          "importance_score": 60,
+          "sentences": [
+            "Increased sales revenue by 51% for LatAm at Cint in 2018, surpassing sales goals to post the largest increases within the region since its expansion."
+          ]
+        },
+        {
+          "id": "theme-24",
+          "label": "Leadership",
+          "importance_score": 60,
+          "sentences": [
+            "Business Manager - Urban Selling Program Managed the activities and workflow of retail staff associates that acquire business with more than 400 grocery stores in the New York metropolitan area."
+          ]
+        },
+        {
+          "id": "theme-28",
+          "label": "Impact",
+          "importance_score": 60,
+          "sentences": [
+            "Received distinguished expatriate recognition honoring a small select group in a company that employs over 15,000 associates worldwide."
+          ]
+        },
+        {
+          "id": "theme-31",
+          "label": "Education",
+          "importance_score": 60,
+          "sentences": [
+            "Advanced Business Certificate in Marketing Intelligence University of Connecticut ▪ Stamford, CT 2006 Masters of Business Administration (MBA) Quinnipiac University ▪ Hamden, CT 2004Bachelors of Science Marketing Management and International Business Quinnipiac University ▪ Hamden, CT 2002"
+          ]
+        },
+        {
+          "id": "theme-14",
+          "label": "Software Engineering",
+          "importance_score": 57,
+          "sentences": [
+            "Regional Sales Director - U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients."
+          ]
+        },
+        {
+          "id": "theme-32",
+          "label": "Artificial Intelligence",
+          "importance_score": 57,
+          "sentences": [
+            "Proficient with Microsoft Office, Teams, Copilot, MS Studio, ChatGPT, Salesforce, HubSpot, NetSuite, and Nielsen/IRI consumer and retail data; continuously expanding expertise in artificial intelligence"
+          ]
+        },
+        {
+          "id": "theme-6",
+          "label": "Professional Experience Professional Training",
+          "importance_score": 56,
+          "sentences": [
+            "Professional Experience",
+            "Professional Training, Skills and Affiliations"
+          ]
+        },
+        {
+          "id": "theme-7",
+          "label": "Officepro Inc Stamford Remote",
+          "importance_score": 55,
+          "sentences": [
+            "OfficePro Inc, Stamford, CT (Remote) 2022 - Present Director of Business Development Identified and captured new market opportunities, expanding the company's footprint into high value verticals and emerging sectors."
+          ]
+        },
+        {
+          "id": "theme-16",
+          "label": "Drove Programs And Engagement",
+          "importance_score": 55,
+          "sentences": [
+            "Drove programs and engagement that reached 90% of sales goals in 2019, and in 2020 reached 102% growth."
+          ]
+        },
+        {
+          "id": "theme-19",
+          "label": "Maximized Overall Category Strength",
+          "importance_score": 55,
+          "sentences": [
+            "Maximized overall category strength by increasing 25% in sales for the top two Sun Products Brands in Q1 2016, led by amongst other things, more shelf space and the introduction of new items."
+          ]
+        },
+        {
+          "id": "theme-4",
+          "label": "Impact",
+          "importance_score": 52,
+          "sentences": [
+            "Known for surpassing sales goals, expanding enterprise accounts, and leading high impact initiatives across the U.S., Latin America, and Europe."
+          ]
+        },
+        {
+          "id": "theme-8",
+          "label": "Leadership",
+          "importance_score": 52,
+          "sentences": [
+            "Client Engagement Manager Led training and mentorship programs for AV Technicians, promoting best practices in client interaction and boosting team performance and cohesion."
+          ]
+        },
+        {
+          "id": "theme-23",
+          "label": "Leadership",
+          "importance_score": 52,
+          "sentences": [
+            "Also, received positive feedback from clients and letter of recommendation from President of Alva Amco for outstanding analytical performance."
+          ]
+        },
+        {
+          "id": "theme-25",
+          "label": "Cloud & Data",
+          "importance_score": 52,
+          "sentences": [
+            "Created and maintained a database of New York metropolitan area grocery stores that benefited clients such as Minute Maid, New World Pasta and Bush Beans by providing them with precise store location, inventory capacity and other statistical information that streamline cost."
+          ]
+        }
+      ],
+      "entities": [
+        {
+          "name": "U.S",
+          "mentions": 2,
+          "theme_ids": [
+            "theme-14"
+          ]
+        },
+        {
+          "name": "Business Manager",
+          "mentions": 2,
+          "theme_ids": [
+            "theme-24"
+          ]
+        },
+        {
+          "name": "New York",
+          "mentions": 2,
+          "theme_ids": [
+            "theme-24",
+            "theme-25"
+          ]
+        },
+        {
+          "name": "MAIN",
+          "mentions": 1,
+          "theme_ids": []
+        },
+        {
+          "name": "MPinho",
+          "mentions": 1,
+          "theme_ids": []
+        },
+        {
+          "name": "Qualifications Profile",
+          "mentions": 1,
+          "theme_ids": []
+        },
+        {
+          "name": "Business",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-3"
+          ]
+        },
+        {
+          "name": "Known",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-4"
+          ]
+        },
+        {
+          "name": "Latin",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-4"
+          ]
+        },
+        {
+          "name": "Europe",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-4"
+          ]
+        },
+        {
+          "name": "Multilingual",
+          "mentions": 1,
+          "theme_ids": []
+        },
+        {
+          "name": "Professional Experience",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-6"
+          ]
+        },
+        {
+          "name": "OfficePro",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-7"
+          ]
+        },
+        {
+          "name": "Present Director",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-7"
+          ]
+        },
+        {
+          "name": "Business Development Identified",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-7"
+          ]
+        },
+        {
+          "name": "Delivered",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-3"
+          ]
+        },
+        {
+          "name": "Strengthened",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-3"
+          ]
+        },
+        {
+          "name": "Client Engagement Manager Led",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-8"
+          ]
+        },
+        {
+          "name": "Represented",
+          "mentions": 1,
+          "theme_ids": []
+        },
+        {
+          "name": "Lapine",
+          "mentions": 1,
+          "theme_ids": []
+        },
+        {
+          "name": "Business Development Manager Developed",
+          "mentions": 1,
+          "theme_ids": []
+        },
+        {
+          "name": "Served",
+          "mentions": 1,
+          "theme_ids": []
+        },
+        {
+          "name": "BDT",
+          "mentions": 1,
+          "theme_ids": []
+        },
+        {
+          "name": "Established",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-3"
+          ]
+        },
+        {
+          "name": "Fostered",
+          "mentions": 1,
+          "theme_ids": []
+        },
+        {
+          "name": "Regional Sales Director",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-14"
+          ]
+        },
+        {
+          "name": "Latin America Developed",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-14"
+          ]
+        },
+        {
+          "name": "SAAS",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-14"
+          ]
+        },
+        {
+          "name": "Latin American",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-14"
+          ]
+        },
+        {
+          "name": "Increased",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-15"
+          ]
+        },
+        {
+          "name": "LatAm",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-15"
+          ]
+        },
+        {
+          "name": "Cint",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-15"
+          ]
+        },
+        {
+          "name": "Drove",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-16"
+          ]
+        },
+        {
+          "name": "Category Development Manager Produced",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-18"
+          ]
+        },
+        {
+          "name": "Maximized",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-19"
+          ]
+        },
+        {
+          "name": "Sun Products Brands",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-19"
+          ]
+        },
+        {
+          "name": "Provided",
+          "mentions": 1,
+          "theme_ids": []
+        },
+        {
+          "name": "Sun",
+          "mentions": 1,
+          "theme_ids": []
+        },
+        {
+          "name": "Acosta Sales",
+          "mentions": 1,
+          "theme_ids": []
+        },
+        {
+          "name": "Category Development Manager Directly",
+          "mentions": 1,
+          "theme_ids": [
+            "theme-18"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "field": "headshot",
+          "original_name": "headshot-1783787785076-f7a73ecc.jpg",
+          "semantic_type": "professional_portrait",
+          "importance_score": 87,
+          "visual_quality": {
+            "width": 400,
+            "height": 400,
+            "megapixels": 0.16,
+            "resolution_score": 36,
+            "sharpness_score": 73,
+            "exposure_score": 75,
+            "overall_score": 57
+          },
+          "subject": "Headshot 1783787785076 F7A73Ecc",
+          "scene": "Headshot 1783787785076 F7A73Ecc",
+          "relationship_to_text": "MAIN SOURCE: MPinho _Resume_2026.doc",
+          "relationship_score": 0.2599,
+          "recommended_placement": "hero",
+          "recommended_crop": "portrait crop; preserve the full face, shoulders, and natural headroom",
+          "caption": "Headshot 1783787785076 F7A73Ecc",
+          "subtitle": "MAIN SOURCE: MPinho _Resume_2026.doc",
+          "priority": 87
+        },
+        {
+          "field": "gallery",
+          "original_name": "gallery-1783787765449-45a28cf2.jfif",
+          "semantic_type": "supporting_gallery_image",
+          "importance_score": 61,
+          "visual_quality": {
+            "width": 1125,
+            "height": 663,
+            "megapixels": 0.75,
+            "resolution_score": 50,
+            "sharpness_score": 100,
+            "exposure_score": 82,
+            "overall_score": 74
+          },
+          "subject": "Gallery 1783787765449 45A28Cf2",
+          "scene": "Gallery 1783787765449 45A28Cf2",
+          "relationship_to_text": "MAIN SOURCE: MPinho _Resume_2026.doc",
+          "relationship_score": 0.2747,
+          "recommended_placement": "visual story near the closest semantic theme",
+          "recommended_crop": "preserve the main subject",
+          "caption": "Gallery 1783787765449 45A28Cf2",
+          "subtitle": "MAIN SOURCE: MPinho _Resume_2026.doc",
+          "priority": 61
+        },
+        {
+          "field": "gallery",
+          "original_name": "gallery-1783787765643-981f310b.jfif",
+          "semantic_type": "supporting_gallery_image",
+          "importance_score": 59,
+          "visual_quality": {
+            "width": 989,
+            "height": 767,
+            "megapixels": 0.76,
+            "resolution_score": 50,
+            "sharpness_score": 76,
+            "exposure_score": 74,
+            "overall_score": 64
+          },
+          "subject": "Gallery 1783787765643 981F310B",
+          "scene": "Gallery 1783787765643 981F310B",
+          "relationship_to_text": "MAIN SOURCE: MPinho _Resume_2026.doc",
+          "relationship_score": 0.2704,
+          "recommended_placement": "visual story near the closest semantic theme",
+          "recommended_crop": "preserve the main subject",
+          "caption": "Gallery 1783787765643 981F310B",
+          "subtitle": "MAIN SOURCE: MPinho _Resume_2026.doc",
+          "priority": 59
+        },
+        {
+          "field": "gallery",
+          "original_name": "gallery-1783787765139-986c7c49.jfif",
+          "semantic_type": "supporting_gallery_image",
+          "importance_score": 58,
+          "visual_quality": {
+            "width": 480,
+            "height": 400,
+            "megapixels": 0.19,
+            "resolution_score": 37,
+            "sharpness_score": 73,
+            "exposure_score": 100,
+            "overall_score": 62
+          },
+          "subject": "Gallery 1783787765139 986C7C49",
+          "scene": "Gallery 1783787765139 986C7C49",
+          "relationship_to_text": "MAIN SOURCE: MPinho _Resume_2026.doc",
+          "relationship_score": 0.2552,
+          "recommended_placement": "visual story near the closest semantic theme",
+          "recommended_crop": "preserve the main subject",
+          "caption": "Gallery 1783787765139 986C7C49",
+          "subtitle": "MAIN SOURCE: MPinho _Resume_2026.doc",
+          "priority": 58
+        },
+        {
+          "field": "gallery",
+          "original_name": "gallery-1783787765828-85aef0cd.jfif",
+          "semantic_type": "supporting_gallery_image",
+          "importance_score": 57,
+          "visual_quality": {
+            "width": 800,
+            "height": 800,
+            "megapixels": 0.64,
+            "resolution_score": 47,
+            "sharpness_score": 50,
+            "exposure_score": 82,
+            "overall_score": 55
+          },
+          "subject": "Gallery 1783787765828 85Aef0Cd",
+          "scene": "Gallery 1783787765828 85Aef0Cd",
+          "relationship_to_text": "MAIN SOURCE: MPinho _Resume_2026.doc",
+          "relationship_score": 0.2648,
+          "recommended_placement": "visual story near the closest semantic theme",
+          "recommended_crop": "preserve the main subject",
+          "caption": "Gallery 1783787765828 85Aef0Cd",
+          "subtitle": "MAIN SOURCE: MPinho _Resume_2026.doc",
+          "priority": 57
+        }
+      ],
+      "warnings": [
+        "Florence-2 could not analyze headshot-1783787785076-f7a73ecc.jpg: RobertaTokenizer has no attribute additional_special_tokens",
+        "Florence-2 could not analyze gallery-1783787765828-85aef0cd.jfif: RobertaTokenizer has no attribute additional_special_tokens",
+        "Florence-2 could not analyze gallery-1783787765139-986c7c49.jfif: RobertaTokenizer has no attribute additional_special_tokens",
+        "Florence-2 could not analyze gallery-1783787765643-981f310b.jfif: RobertaTokenizer has no attribute additional_special_tokens",
+        "Florence-2 could not analyze gallery-1783787765449-45a28cf2.jfif: RobertaTokenizer has no attribute additional_special_tokens"
+      ]
+    },
+    "privacy": {
+      "exclusions": [],
+      "notes": ""
+    },
+    "assets": {
+      "headshot": [
+        {
+          "field": "headshot",
+          "src": "assets/headshot.jpg",
+          "originalName": "headshot-1783787785076-f7a73ecc.jpg",
+          "mimetype": "image/jpeg",
+          "vision_analyzed": true,
+          "importance_score": 87,
+          "visual_quality": {
+            "width": 400,
+            "height": 400,
+            "megapixels": 0.16,
+            "resolution_score": 36,
+            "sharpness_score": 73,
+            "exposure_score": 75,
+            "overall_score": 57
+          },
+          "subject": "Headshot 1783787785076 F7A73Ecc",
+          "scene": "Headshot 1783787785076 F7A73Ecc",
+          "relationship_to_text": "MAIN SOURCE: MPinho _Resume_2026.doc",
+          "recommended_placement": "hero",
+          "recommended_crop": "portrait crop; preserve the full face, shoulders, and natural headroom",
+          "caption": "Headshot 1783787785076 F7A73Ecc",
+          "subtitle": "MAIN SOURCE: MPinho _Resume_2026.doc",
+          "priority": 87
+        }
+      ],
+      "logo": [],
+      "gallery": [
+        {
+          "field": "gallery",
+          "src": "assets/gallery-1.jfif",
+          "originalName": "gallery-1783787765828-85aef0cd.jfif",
+          "mimetype": "image/jpeg",
+          "vision_analyzed": true,
+          "importance_score": 57,
+          "visual_quality": {
+            "width": 800,
+            "height": 800,
+            "megapixels": 0.64,
+            "resolution_score": 47,
+            "sharpness_score": 50,
+            "exposure_score": 82,
+            "overall_score": 55
+          },
+          "subject": "Gallery 1783787765828 85Aef0Cd",
+          "scene": "Gallery 1783787765828 85Aef0Cd",
+          "relationship_to_text": "MAIN SOURCE: MPinho _Resume_2026.doc",
+          "recommended_placement": "visual story near the closest semantic theme",
+          "recommended_crop": "preserve the main subject",
+          "caption": "Gallery 1783787765828 85Aef0Cd",
+          "subtitle": "MAIN SOURCE: MPinho _Resume_2026.doc",
+          "priority": 57
+        },
+        {
+          "field": "gallery",
+          "src": "assets/gallery-2.jfif",
+          "originalName": "gallery-1783787765139-986c7c49.jfif",
+          "mimetype": "image/jpeg",
+          "vision_analyzed": true,
+          "importance_score": 58,
+          "visual_quality": {
+            "width": 480,
+            "height": 400,
+            "megapixels": 0.19,
+            "resolution_score": 37,
+            "sharpness_score": 73,
+            "exposure_score": 100,
+            "overall_score": 62
+          },
+          "subject": "Gallery 1783787765139 986C7C49",
+          "scene": "Gallery 1783787765139 986C7C49",
+          "relationship_to_text": "MAIN SOURCE: MPinho _Resume_2026.doc",
+          "recommended_placement": "visual story near the closest semantic theme",
+          "recommended_crop": "preserve the main subject",
+          "caption": "Gallery 1783787765139 986C7C49",
+          "subtitle": "MAIN SOURCE: MPinho _Resume_2026.doc",
+          "priority": 58
+        },
+        {
+          "field": "gallery",
+          "src": "assets/gallery-3.jfif",
+          "originalName": "gallery-1783787765643-981f310b.jfif",
+          "mimetype": "image/jpeg",
+          "vision_analyzed": true,
+          "importance_score": 59,
+          "visual_quality": {
+            "width": 989,
+            "height": 767,
+            "megapixels": 0.76,
+            "resolution_score": 50,
+            "sharpness_score": 76,
+            "exposure_score": 74,
+            "overall_score": 64
+          },
+          "subject": "Gallery 1783787765643 981F310B",
+          "scene": "Gallery 1783787765643 981F310B",
+          "relationship_to_text": "MAIN SOURCE: MPinho _Resume_2026.doc",
+          "recommended_placement": "visual story near the closest semantic theme",
+          "recommended_crop": "preserve the main subject",
+          "caption": "Gallery 1783787765643 981F310B",
+          "subtitle": "MAIN SOURCE: MPinho _Resume_2026.doc",
+          "priority": 59
+        },
+        {
+          "field": "gallery",
+          "src": "assets/gallery-4.jfif",
+          "originalName": "gallery-1783787765449-45a28cf2.jfif",
+          "mimetype": "image/jpeg",
+          "vision_analyzed": true,
+          "importance_score": 61,
+          "visual_quality": {
+            "width": 1125,
+            "height": 663,
+            "megapixels": 0.75,
+            "resolution_score": 50,
+            "sharpness_score": 100,
+            "exposure_score": 82,
+            "overall_score": 74
+          },
+          "subject": "Gallery 1783787765449 45A28Cf2",
+          "scene": "Gallery 1783787765449 45A28Cf2",
+          "relationship_to_text": "MAIN SOURCE: MPinho _Resume_2026.doc",
+          "recommended_placement": "visual story near the closest semantic theme",
+          "recommended_crop": "preserve the main subject",
+          "caption": "Gallery 1783787765449 45A28Cf2",
+          "subtitle": "MAIN SOURCE: MPinho _Resume_2026.doc",
+          "priority": 61
+        }
+      ],
+      "resume": [
+        {
+          "field": "resume",
+          "src": "assets/resume.doc",
+          "originalName": "MPinho _Resume_2026.doc",
+          "mimetype": "application/msword"
+        }
+      ]
+    }
+  },
+  "colors": {
+    "color1": "#13294B",
+    "color2": "#C9873A"
+  },
+  "privacy": {
+    "exclusions": [],
+    "notes": ""
+  },
+  "assets": {
+    "headshot": [
+      {
+        "field": "headshot",
+        "src": "assets/headshot.jpg",
+        "originalName": "headshot-1783787785076-f7a73ecc.jpg",
+        "mimetype": "image/jpeg",
+        "vision_analyzed": true,
+        "importance_score": 87,
+        "visual_quality": {
+          "width": 400,
+          "height": 400,
+          "megapixels": 0.16,
+          "resolution_score": 36,
+          "sharpness_score": 73,
+          "exposure_score": 75,
+          "overall_score": 57
+        },
+        "subject": "Headshot 1783787785076 F7A73Ecc",
+        "scene": "Headshot 1783787785076 F7A73Ecc",
+        "relationship_to_text": "MAIN SOURCE: MPinho _Resume_2026.doc",
+        "recommended_placement": "hero",
+        "recommended_crop": "portrait crop; preserve the full face, shoulders, and natural headroom",
+        "caption": "Headshot 1783787785076 F7A73Ecc",
+        "subtitle": "MAIN SOURCE: MPinho _Resume_2026.doc",
+        "priority": 87
+      }
+    ],
+    "logo": [],
+    "gallery": [
+      {
+        "field": "gallery",
+        "src": "assets/gallery-1.jfif",
+        "originalName": "gallery-1783787765828-85aef0cd.jfif",
+        "mimetype": "image/jpeg",
+        "vision_analyzed": true,
+        "importance_score": 57,
+        "visual_quality": {
+          "width": 800,
+          "height": 800,
+          "megapixels": 0.64,
+          "resolution_score": 47,
+          "sharpness_score": 50,
+          "exposure_score": 82,
+          "overall_score": 55
+        },
+        "subject": "Gallery 1783787765828 85Aef0Cd",
+        "scene": "Gallery 1783787765828 85Aef0Cd",
+        "relationship_to_text": "MAIN SOURCE: MPinho _Resume_2026.doc",
+        "recommended_placement": "visual story near the closest semantic theme",
+        "recommended_crop": "preserve the main subject",
+        "caption": "Gallery 1783787765828 85Aef0Cd",
+        "subtitle": "MAIN SOURCE: MPinho _Resume_2026.doc",
+        "priority": 57
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-2.jfif",
+        "originalName": "gallery-1783787765139-986c7c49.jfif",
+        "mimetype": "image/jpeg",
+        "vision_analyzed": true,
+        "importance_score": 58,
+        "visual_quality": {
+          "width": 480,
+          "height": 400,
+          "megapixels": 0.19,
+          "resolution_score": 37,
+          "sharpness_score": 73,
+          "exposure_score": 100,
+          "overall_score": 62
+        },
+        "subject": "Gallery 1783787765139 986C7C49",
+        "scene": "Gallery 1783787765139 986C7C49",
+        "relationship_to_text": "MAIN SOURCE: MPinho _Resume_2026.doc",
+        "recommended_placement": "visual story near the closest semantic theme",
+        "recommended_crop": "preserve the main subject",
+        "caption": "Gallery 1783787765139 986C7C49",
+        "subtitle": "MAIN SOURCE: MPinho _Resume_2026.doc",
+        "priority": 58
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-3.jfif",
+        "originalName": "gallery-1783787765643-981f310b.jfif",
+        "mimetype": "image/jpeg",
+        "vision_analyzed": true,
+        "importance_score": 59,
+        "visual_quality": {
+          "width": 989,
+          "height": 767,
+          "megapixels": 0.76,
+          "resolution_score": 50,
+          "sharpness_score": 76,
+          "exposure_score": 74,
+          "overall_score": 64
+        },
+        "subject": "Gallery 1783787765643 981F310B",
+        "scene": "Gallery 1783787765643 981F310B",
+        "relationship_to_text": "MAIN SOURCE: MPinho _Resume_2026.doc",
+        "recommended_placement": "visual story near the closest semantic theme",
+        "recommended_crop": "preserve the main subject",
+        "caption": "Gallery 1783787765643 981F310B",
+        "subtitle": "MAIN SOURCE: MPinho _Resume_2026.doc",
+        "priority": 59
+      },
+      {
+        "field": "gallery",
+        "src": "assets/gallery-4.jfif",
+        "originalName": "gallery-1783787765449-45a28cf2.jfif",
+        "mimetype": "image/jpeg",
+        "vision_analyzed": true,
+        "importance_score": 61,
+        "visual_quality": {
+          "width": 1125,
+          "height": 663,
+          "megapixels": 0.75,
+          "resolution_score": 50,
+          "sharpness_score": 100,
+          "exposure_score": 82,
+          "overall_score": 74
+        },
+        "subject": "Gallery 1783787765449 45A28Cf2",
+        "scene": "Gallery 1783787765449 45A28Cf2",
+        "relationship_to_text": "MAIN SOURCE: MPinho _Resume_2026.doc",
+        "recommended_placement": "visual story near the closest semantic theme",
+        "recommended_crop": "preserve the main subject",
+        "caption": "Gallery 1783787765449 45A28Cf2",
+        "subtitle": "MAIN SOURCE: MPinho _Resume_2026.doc",
+        "priority": 61
+      }
+    ],
+    "resume": [
+      {
+        "field": "resume",
+        "src": "assets/resume.doc",
+        "originalName": "MPinho _Resume_2026.doc",
+        "mimetype": "application/msword"
+      }
+    ]
+  },
+  "workflow": {
+    "purpose_key": "adaptive",
+    "purpose_label": "Adaptive website / let the generator decide",
+    "visual_style": "adaptive",
+    "creative_preferences": {
+      "interaction_style": "medium",
+      "mouse_effects": "none",
+      "scroll_animations": "none",
+      "card_style": "ai_choice",
+      "section_density": "balanced",
+      "animation_style": "ai_choice",
+      "accent_style": "ai_choice"
+    }
+  },
+  "visual_direction": "Choose the strongest layout and design system for the supplied material and customer prompt. Avoid generic resume-template sections.",
+  "color_strategy": "Use #13294B and #C9873A as the main color direction.",
+  "pages_or_sections": [
+    {
+      "id": "hero",
+      "label": "Hero",
+      "purpose": "Create a clear first impression from the approved source material.",
+      "content_notes": [
+        "MPinho _Resume_2026.doc",
+        "Qualifications Profile"
+      ]
+    },
+    {
+      "id": "about",
+      "label": "About Qualifications",
+      "purpose": "Turn the strongest provided facts into a natural website narrative without adding unsupported details.",
+      "content_notes": [
+        "MPinho _Resume_2026.doc",
+        "Qualifications Profile",
+        "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding…",
+        "Professional Experience",
+        "2022",
+        "Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful relationships with prospects, selling…"
+      ]
+    },
+    {
+      "id": "projects",
+      "label": "Projects",
+      "purpose": "Present every source-supported project as useful visitor-facing cards.",
+      "content_notes": [
+        "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding…",
+        "U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients.",
+        "Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful relationships with prospects, selling…",
+        "Category Development Manager Directly collaborated with clients such as Heinz, Starkist and Pinnacle Foods to further establish and develop best business practices while striving towards increases in company profit. Trained leadership development program…"
+      ]
+    },
+    {
+      "id": "services",
+      "label": "Services",
+      "purpose": "Show source-supported offers, products, packages, or services clearly.",
+      "content_notes": [
+        "Business development and sales leader with 15+ years of experience driving revenue growth, strengthening client relationships, and delivering data driven insights across market research, SaaS, and consumer goods. Known for surpassing sales goals, expanding…",
+        "Business Development Manager Developed and implemented strategic business and marketing plans. Served as an enthusiastic leader of the BDT helping to win a large enterprise client. Established productive and successful relationships with prospects, selling…",
+        "U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients.",
+        "Category Development Manager Produced over $59 million in sales from drug channels and e-commerce by working with the team responsible for priority customers. Maximized overall category strength by increasing 25% in sales for the top two Sun Products Brands…",
+        "Category Development Manager Directly collaborated with clients such as Heinz, Starkist and Pinnacle Foods to further establish and develop best business practices while striving towards increases in company profit. Trained leadership development program…",
+        "Received distinguished expatriate recognition honoring a small select group in a company that employs over 15,000 associates worldwide. Category Business Analyst"
+      ]
+    },
+    {
+      "id": "proof",
+      "label": "Credibility",
+      "purpose": "Make concrete evidence easy to scan without treating contact details or standalone certificates as marketing proof.",
+      "content_notes": [
+        "Professional Experience",
+        "Professional Training, Skills and Affiliations",
+        "Cint, NYC, NY",
+        "U.S. and Latin America Developed new API/SAAS sales opportunities to U.S. and Latin American online market research industry clients, consulting MR agencies and end clients.",
+        "Increased sales revenue by 51% for LatAm at Cint in 2018, surpassing sales goals to post the largest increases within the region since its expansion. Drove programs and engagement that reached 90% of sales goals in 2019, and in 2020 reached 102% growth.",
+        "Category Development Manager Produced over $59 million in sales from drug channels and e-commerce by working with the team responsible for priority customers. Maximized overall category strength by increasing 25% in sales for the top two Sun Products Brands…",
+        "Category Development Manager Directly collaborated with clients such as Heinz, Starkist and Pinnacle Foods to further establish and develop best business practices while striving towards increases in company profit. Trained leadership development program…"
+      ]
+    },
+    {
+      "id": "contact",
+      "label": "Connect",
+      "purpose": "Give the visitor a privacy-safe next step using only non-excluded contact details when available.",
+      "content_notes": [
+        "MPinho _Resume_2026.doc"
+      ]
+    }
+  ],
+  "calls_to_action": [],
+  "seo": {
+    "title": "Qualifications Profile",
+    "description": "MPinho _Resume_2026.doc"
+  },
+  "contact": {
+    "email": "",
+    "phone": "",
+    "location": "",
+    "linkedin": "",
+    "github": "",
+    "portfolio": "",
+    "booking": "",
+    "publication": ""
+  }
+}

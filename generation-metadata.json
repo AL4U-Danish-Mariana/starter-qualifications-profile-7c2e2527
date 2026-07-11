@@ -1,0 +1,151 @@
+{
+  "generatedBy": "Local self-hosted model dynamic website generation",
+  "generatedAt": "2026-07-11T21:09:28.751Z",
+  "summary": "Rendered from Brand DNA, UX storyboard, layout blueprint, component selection, and motion plan. Design score: 10/10.",
+  "requiredFiles": [
+    "index.html",
+    "styles.css",
+    "script.js"
+  ],
+  "generationDebug": {
+    "model_used": "component-renderer",
+    "model_base_url": null,
+    "plan_generated_at": "2026-07-11T21:09:28.607Z",
+    "design_seed": "3118371f7074e401",
+    "subject_type": "personal portfolio",
+    "detected_identity_name": "Qualifications Profile",
+    "selected_site_type": "personal portfolio",
+    "generated_headline": "Building practical systems through Professional Experience for meaningful.",
+    "generated_identity_tag": "Professional Experience",
+    "selected_visual_language": "Apple-inspired keynote narrative",
+    "generated_theme_system": {
+      "primary_palette": {
+        "100": "color-mix(in srgb,#13294B 12%,#fff)",
+        "500": "#13294B",
+        "700": "#13294B"
+      },
+      "accent_palette": {
+        "100": "color-mix(in srgb,#C9873A 12%,#fff)",
+        "400": "#C9873A",
+        "600": "#C9873A"
+      },
+      "neutral_palette": {
+        "ink": "#111827",
+        "muted": "#5b6475",
+        "paper": "#fbfdff",
+        "soft": "#f0f4f8",
+        "line": "#dce4ee"
+      },
+      "card_radius": "20px",
+      "card_depth": "glass",
+      "shadow_style": "0 22px 64px rgba(15,23,42,.13)",
+      "animation_density": "none",
+      "typography_personality": {
+        "name": "quiet architectural",
+        "display": "Avenir Next, Century Gothic, Segoe UI, sans-serif",
+        "body": "Inter, Segoe UI, Arial, sans-serif"
+      },
+      "spacing_scale": {
+        "section": "clamp(72px,10vw,132px)",
+        "gap": "20px"
+      },
+      "background_system": "architectural-grid",
+      "nav_style": "top",
+      "texture": "none",
+      "image_treatment": "circle",
+      "interaction_intensity": "medium",
+      "motion_personality": "creative",
+      "accent_style": "minimal",
+      "card_style": "glass",
+      "section_separator": "none",
+      "visual_language": "Apple-inspired keynote narrative",
+      "preferences": {
+        "interaction_style": "medium",
+        "mouse_effects": "none",
+        "scroll_animations": "none",
+        "card_style": "ai_choice",
+        "section_density": "balanced",
+        "animation_style": "ai_choice",
+        "accent_style": "ai_choice"
+      }
+    },
+    "narrative_graph_summary": {
+      "core_identity": {
+        "name": "Qualifications Profile",
+        "profession": "",
+        "identity": "MPinho _Resume_2026.doc"
+      },
+      "major_themes": [
+        "Impact"
+      ],
+      "highlight_category": "Impact",
+      "section_sequence": [
+        "hero",
+        "about",
+        "highlights",
+        "projects",
+        "experience",
+        "leadership",
+        "achievements",
+        "gallery",
+        "faq",
+        "contact"
+      ],
+      "section_confidence": {
+        "about": 0.98,
+        "projects": 0.8999999999999999,
+        "services": 0,
+        "audience": 0,
+        "experience": 0.78,
+        "skills": 0,
+        "highlights": 0.92,
+        "achievements": 0.7100000000000001,
+        "gallery": 0.92,
+        "faq": 0.905,
+        "contact": 0.7,
+        "leadership": 0.86
+      }
+    },
+    "selected_layout_strategy": "image_led_portfolio",
+    "extracted_project_count": 4,
+    "extracted_experience_count": 0,
+    "extracted_skill_categories": [],
+    "image_count": 5,
+    "image_usage_count": 5,
+    "vision_analysis_count": 5,
+    "semantic_cluster_count": 16,
+    "fixed_template_used": false,
+    "fallback_used": false,
+    "quality_score": {
+      "brand_fit": 7,
+      "visual_quality": 10,
+      "originality": 10,
+      "content_synthesis": 10,
+      "asset_usage": 10,
+      "cta_quality": 10,
+      "privacy_safety": 10,
+      "template_similarity": 0
+    },
+    "validation_failures": [],
+    "grounded_fact_count": 20,
+    "unsupported_fact_count_removed": 0,
+    "generation_passes": [
+      "initial_render"
+    ],
+    "repair_actions": [],
+    "compact_recovery_used": false,
+    "final_creative_review": {
+      "ok": true,
+      "questions": {
+        "handcrafted": true,
+        "specifically_for_subject": true,
+        "every_section_meaningful": true,
+        "removable_filler_absent": true,
+        "visual_story_present": true,
+        "five_second_story_clear": true,
+        "premium_value": true
+      },
+      "failures": []
+    }
+  }
+}
